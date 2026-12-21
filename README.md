@@ -81,6 +81,7 @@
 - [MMAU: A Massive Multi-Task Audio Understanding and Reasoning Benchmark](https://arxiv.org/abs/2410.19168) — ICLR (2025). Large multitask benchmark for audio understanding and reasoning.
 - [AudioMarathon: A Comprehensive Benchmark for Long-Context Audio Understanding and Efficiency in Audio LLMs](https://arxiv.org/abs/2510.07293) — arXiv (2025). Long-context benchmark for realistic long-form audio understanding and efficiency.
 - [VoiceAssistant-Eval: Benchmarking AI Assistants across Listening, Speaking, and Viewing](https://arxiv.org/abs/2509.22651) — arXiv (2025). Broad benchmark for next-generation multimodal voice assistants.
+- [AICC Bench: Do Full-Duplex Assistants Search When Needed and Deliver Correct Answers in Time?](https://arxiv.org/abs/2612.30293) — arXiv (2026). Tests when a voice agent needs to search and whether it delivers a correct answer before the caller speaks again.
 
 ## Datasets :card_file_box:
 
